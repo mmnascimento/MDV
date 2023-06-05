@@ -1,0 +1,32 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+
+\title{Scientific Writing Course}
+\author{Mariana Nascimento}
+\date{June 2023}
+
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage[scaled]{helvet} % Changing font to Helvetica
+\renewcommand\familydefault{\sfdefault} % Changing font to Helvetica
+\usepackage[T1]{fontenc} % Changing font to Helvetica
+\usepackage[sorting=none]{biblatex}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+The relevance of having an accurate understanding of both viral population dynamics as well as viral evolutionary response to environmental conditions has become increasingly apparent in recent years.   {\color{red}(...)} The field of viral evolution places great emphasis on the dichotomy between DNA and RNA viruses, given the considerable differences between these two groups in molecular terms, particularly concerning the difference in fidelity of DNA and RNA polymerases  {\color{red}(ref)}. Numerous studies involving DNA and RNA viruses have contributed to the general consensus that lower fidelity replication is at the foundation of RNA virus evolution {\color{red}(refs)}, allowing for more exploration of sequence space and faster adaptation to changing environments. This gives then rise to the concept of a viral quasispecies. In contrast, DNA viruses are thought to mutate slower and be more stable {\color{red}(refs)}, in line with the lower error rates of DNA polymerases and their ability to perform error-correction. 
+
+However, as new molecular techniques arise, multiple studies that do not corroborate this binary view of DNA and RNA viral evolution as diametric opposites have emerged. {\color{red}**INTRODUCE MDV, EXAMPLES, highlight differences between cell culture studies and in vivo studies as well**}
+The apparent incongruity between these studies and the scientific consensus regarding viral evolution highlights the lingering need for methods that allow the generation of accurate genomic data from viral populations at individual genome level. Information on the mutational load of individuals as well as the interplay of these mutations is essential in order to fully characterize a given population at any given point. 
+
+While the advent of next-generation sequencing has contributed greatly to advance knowledge thus far, the intra-population level of viral evolutionary dynamics remains largely obscure  {\color{red}refs to BACK UP THE CLAIM}. Most widely used methods for viral WGS (whole genome sequencing) have limited capability in retrieving genomic information for individuals of a viral population in a faithful manner. Currently, there is substantial reliance on nucleic acid amplification for enrichment of viral DNA from mixed samples, and on short-read, amplification-based sequencing technologies  {\color{red}(refs)}. Resulting viral genomic data is usually limited to a span of 300 nucleotides per sequencing read and contains confounding amplification artifacts {\color{red}**something about percentage of artifacts and severity of subsequent analytical difficulty**}. Thus, it is not possible to recover information beyond the mutational makeup of the population as a whole. In the case of cell-associated viruses, such as MDV (Marek's disease virus), these limitations are greater, given that physical separation of viral particles from their host counterparts is cumbersome and often results in low yields when extracting viral DNA, requiring more intensive extraction, enrichment and sequencing protocols {\color{red}(refs)}. As such, additional methods 
+
+Here, we describe an amplification-free long-read viral WGS approach using\\ CRISPR-Cas9 based host depletion in combination with Nanopore sequencing to be used on its own or in combination with with widely available short-read methods. Moreover, we report its use in more in-depth characterization of mutant hypermutator and hyperfidelity MDV populations in both cell culture and animal tissue samples.
+
+The availability of a long-read approach with the flexibility of CRISPR-Cas9 mediated host depletion may help elucidate other previously unknown aspects of the MDV/herpesvirus life cycle, such as integration sites. Simultaneously, these results also provide a rationale for improved retrieval of accurate whole genome viral information beyond the example of MDV explored in this study. 
+
+\end{document}
